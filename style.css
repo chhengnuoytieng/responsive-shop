@@ -1,0 +1,286 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    height: 100%;
+    width: 100%;
+     background-color: rgb(242, 244, 244);
+    
+}
+.container-title{
+    margin-left: 10px;
+    
+    margin-top: 5px;
+   
+    
+
+}
+.title{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20rem;
+    margin:0 0 1rem 1rem;
+    width: 95%;
+    height:60px;
+}
+.Home{
+    font-size: 1rem;
+    color: rgb(153, 153, 213);
+    font-weight: 800;
+    
+}
+.link ul{
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    width: 50%;
+    gap: 2rem; 
+    font-size: 1.3rem;
+    font-family: sans-serif;
+    font-weight: 800;
+    color: rgb(175, 232, 186);
+}
+.link ul li:hover{
+    text-decoration: underline;
+}
+.link ul a{
+   font-size: 1rem;
+    text-decoration: none;
+}
+.icon{
+    background-color: pink;
+    border: none;
+    border-radius: 20px;
+    font-weight: 9000;
+    position: relative;
+    padding: 7px;
+
+
+}
+.icon:hover{
+    background-color: aqua;
+}
+
+.span{
+    position: absolute;
+    top: 1px;
+    right: 4px;
+    color: red;
+    font-size: .8rem;
+
+}
+ /* introduce my self   */
+.webdisign{
+    
+    
+    margin-left: 23px;
+    border-radius: 15px;
+    width: 95%;
+    
+    height: 100%;
+    margin-top: 3rem;
+    
+}
+.title-webdisign{
+    display: flex;
+    gap: 10rem;
+    
+}
+
+img{
+    border-radius: 30px;
+    overflow: hidden;
+    background-repeat: none;
+    background-size: cover;
+}
+.title-text{
+    width: 40%;
+
+}
+.title-text h1{
+    line-height: 4;
+    font-weight: 900;
+
+    font-size: 2rem;
+    color: rgb(22, 59, 47);
+
+}
+.title-text p {
+    font-size: 1rem;
+   color: rgb(106, 106, 201); 
+   line-height: 1.4;
+}
+.title-text button{
+    margin-top: 10px;
+    line-height: 3;
+    padding: 7px;
+    margin-left: 7rem;
+    background-color: orangered;
+    border: none;
+    border-radius: 10px;
+    
+
+}
+.title-text button:hover{
+    box-shadow: 3px 4px 0 rgba(0,0,0,0.3);
+
+}
+
+
+
+
+.background{
+    margin-top: 30px;
+    line-height: 5;
+   width: 95%;
+   margin-left: 20px;
+    
+}
+
+.in-background h1{
+    text-align: center;
+    color: blue;
+}
+
+.artical{
+    width: 95%;
+    display: flex;
+    gap: 30px;
+    margin-bottom: 2rem;
+
+}
+.artical h1{
+    text-align: center;
+    color: red;
+    font-weight: 800;
+    line-height: 2;
+
+}
+.artical h1:hover{
+    color: rgb(194, 57, 80);
+    font-weight: 900;
+}
+.artical p{
+    color: blueviolet;
+    margin-left: 20px;
+    width: 100%;
+}
+.motivation{
+    text-align: center;
+    color: red;
+    line-height: 3;
+}
+.photo-computer{
+    width: 95%;
+}
+.text-computer h1{
+    text-align: center;
+    color: blue;
+    line-height: 5;
+
+
+}
+.classPhoto{
+    display: grid;
+}
+.imgs{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+    gap: 1rem;
+}
+
+.type-computer{
+    margin-left: 10px;
+    width: 95%;
+    
+}
+.type-text h1{
+    color: blueviolet;
+    text-align: center;
+}
+.buy-computer h1{
+    font-size: 1rem;
+    margin-left: 3.5rem;
+    color: aqua;
+    line-height: 2;
+    
+
+}
+
+
+.buy-computer p{
+    margin-top: 0.2rem;
+    color: darkgoldenrod;
+    margin-left: 50px;
+}
+.buy-computer button{
+    text-align: center;
+    color: orange;
+    padding: 5px;
+    margin-left: 90px;
+    line-height: 1;
+    margin-top: 10px;
+    margin-bottom: 2rem;
+}
+
+.all-container-computer{
+    display: grid;
+    gap: 1rem;
+}
+.type-computer{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(330px,1fr));
+}
+
+.descript{
+    display: flex;
+    gap: 1rem;
+}
+.contact {
+    width: 95%;
+    margin-left: 15px;
+   
+    
+   
+}
+.contact h1{
+    color: chartreuse;
+    line-height: 3;
+    margin-left: 20rem;
+
+}
+
+.text-descripte p{
+    line-height: 1;
+    color: rgb(193, 142, 142);
+    margin-top: 5rem;
+
+}
+
+@media (max-width: 768px) {
+    .container-title{
+        display:flex ;
+        
+        font-size: .5;
+
+
+    }
+    .link{
+        flex-direction: column;
+
+
+    }
+}
+
+
+
+
+
+
+
+
